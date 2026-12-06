@@ -1,7 +1,7 @@
 <h1 align="center">JevLite-Readout</h1>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="JevLite-Readout" width="100%">
+  <img src="assets/banner.png" alt="JevLite-Readout" width="100%">
 </p>
 
 <h2 align="center">Direct Decisions or Generated Answers?<br>A JevLite-Inspired Study of Frozen-Model Text Classification</h2>
