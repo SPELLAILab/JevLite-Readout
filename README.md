@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  AAAI 2027
+  Accepted at <b>AAAI 2027</b> &middot; <b>Student Poster</b>
 </p>
 
 <p align="center">
