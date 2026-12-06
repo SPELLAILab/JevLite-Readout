@@ -1,0 +1,15 @@
+task,comparison,n,direct_minus_other_accuracy,paired_bootstrap_95_low,paired_bootstrap_95_high,bootstrap_replicates,direct_only_correct,other_only_correct,both_same_correctness,mcnemar_exact_p,holm_adjusted_p
+hinglish_top,direct_minus_json,1000,-0.003,-0.008,0.001,1000,1,4,995,0.375,1.0
+banking77,direct_minus_json,1000,0.005,0.001,0.01,1000,5,0,995,0.0625,0.4375
+tweeteval_sentiment,direct_minus_json,1000,0.003,-0.002,0.009,1000,5,2,993,0.453125,1.0
+emotion,direct_minus_json,1000,-0.003,-0.008,0.001,1000,1,4,995,0.375,1.0
+tweeteval_irony,direct_minus_json,784,0.0,0.0,0.0,1000,0,0,784,1.0,1.0
+snli,direct_minus_json,1000,0.003,-0.002,0.009,1000,5,2,993,0.453125,1.0
+sst5,direct_minus_json,1000,0.002,-0.002,0.007,1000,4,2,994,0.6875,1.0
+hinglish_top,direct_minus_prefix,1000,0.001,0.0,0.003,1000,1,0,999,1.0,1.0
+banking77,direct_minus_prefix,1000,0.003,0.0,0.007,1000,3,0,997,0.25,1.0
+tweeteval_sentiment,direct_minus_prefix,1000,0.0,0.0,0.0,1000,0,0,1000,1.0,1.0
+emotion,direct_minus_prefix,1000,0.0,0.0,0.0,1000,0,0,1000,1.0,1.0
+tweeteval_irony,direct_minus_prefix,784,0.0,0.0,0.0,1000,0,0,784,1.0,1.0
+snli,direct_minus_prefix,1000,0.0,0.0,0.0,1000,0,0,1000,1.0,1.0
+sst5,direct_minus_prefix,1000,0.0,0.0,0.0,1000,0,0,1000,1.0,1.0

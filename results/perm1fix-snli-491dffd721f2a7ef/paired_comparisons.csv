@@ -1,0 +1,3 @@
+task,comparison,n,direct_minus_other_accuracy,paired_bootstrap_95_low,paired_bootstrap_95_high,bootstrap_replicates,direct_only_correct,other_only_correct,both_same_correctness,mcnemar_exact_p,holm_adjusted_p
+snli,direct_minus_json,9824,0.0030537459283387623,0.0014250814332247557,0.0047842019543973945,1000,49,19,9756,0.00035795527161316536,0.00035795527161316536
+snli,direct_minus_prefix,9824,0.0024429967426710096,0.001117162052117264,0.0038680781758957655,1000,37,13,9774,0.000936222910851825,0.000936222910851825

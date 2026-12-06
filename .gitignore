@@ -1,0 +1,14 @@
+data/*
+!data/README.md
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.bin
+*.tmp

@@ -1,0 +1,103 @@
+{
+  "fingerprint": "491dffd721f2a7ef0d03eb3d79bd4a6eeab36f6339b20bbb911d150254244b44",
+  "created_unix": 1790670704.7492692,
+  "contract": {
+    "schema": 1,
+    "study": "frozen-model output-format comparison; not proprietary Jev",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "implementation": "501ee67db4de5586104161a1610b16dbe820473ebdac62db4c0a1f634969b66a",
+    "settings": {
+      "seed": 42,
+      "max_input_tokens": 2048,
+      "max_new_tokens": 24,
+      "bootstrap_reps": 1000,
+      "gpu_hourly_usd": null,
+      "json_prefix": "{\"label\":\"",
+      "code_seed": 1,
+      "max_examples_per_task": null,
+      "run_prefix_generation": true,
+      "max_prefix_new_tokens": 6,
+      "instructions": {
+        "hinglish_top": "Identify the outermost intent in this Hindi-English code-switched request.",
+        "banking77": "Identify the banking customer request intent.",
+        "tweeteval_sentiment": "Classify the overall sentiment of the tweet.",
+        "emotion": "Identify the emotion expressed by the text.",
+        "tweeteval_irony": "Decide whether the tweet is ironic.",
+        "snli": "Determine whether the premise entails, contradicts, or is neutral about the hypothesis.",
+        "sst5": "Classify sentiment on the five-class scale from very negative to very positive."
+      },
+      "greedy": true,
+      "batch_size": 1
+    },
+    "environment": {
+      "python": "3.12.13",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "5.8.1",
+        "accelerate": "1.13.0",
+        "huggingface-hub": "1.15.0",
+        "numpy": "2.4.6",
+        "pandas": "3.0.3",
+        "scipy": "1.17.1",
+        "scikit-learn": "1.8.0"
+      },
+      "device": "cuda:0",
+      "dtype": "torch.bfloat16",
+      "gpu": "NVIDIA H100 NVL MIG 1g.24gb",
+      "cuda": "12.4",
+      "attention": "sdpa"
+    },
+    "data": {
+      "snli": {
+        "audit": {
+          "task": "snli",
+          "raw_test_rows": 10000,
+          "usable_rows": 9824,
+          "evaluated_rows": 9824,
+          "excluded_rows": 176,
+          "subsample_cap": null,
+          "unknown_label_rows": 0,
+          "duplicate_text_rows_retained": 0,
+          "labels": 3,
+          "source_url": "https://huggingface.co/datasets/stanfordnlp/snli",
+          "files": [
+            {
+              "name": "test.csv",
+              "sha256": "1ca31f63df12c1d14529aa906bb019ce7bf63b2b03d8befa93ea4f0d6e645a1b"
+            }
+          ]
+        },
+        "labels": [
+          "entailment",
+          "neutral",
+          "contradiction"
+        ],
+        "codebook": {
+          "labels": [
+            "entailment",
+            "neutral",
+            "contradiction"
+          ],
+          "codes": [
+            "2",
+            "0",
+            "1"
+          ],
+          "token_ids": [
+            17,
+            15,
+            16
+          ],
+          "prefix_ids": [
+            4913,
+            1502,
+            3252
+          ],
+          "code_seed": 1
+        },
+        "order_sha256": "717c40736a6c8a8a4685dfc228618c82f985802bcf49a006f96b05e59c749fa4"
+      }
+    }
+  }
+}

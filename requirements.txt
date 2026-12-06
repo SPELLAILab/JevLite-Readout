@@ -1,0 +1,10 @@
+# versions actually used for the reported run (see results/inference-v2-*/manifest.json)
+torch==2.6.0
+transformers==5.8.1
+accelerate==1.13.0
+huggingface-hub==1.15.0
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib

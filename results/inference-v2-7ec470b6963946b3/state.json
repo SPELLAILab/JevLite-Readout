@@ -1,0 +1,6 @@
+{
+  "status": "COMPLETE",
+  "updated_unix": 1790669094.9795268,
+  "this_session_wall_seconds": 5916.603539180011,
+  "note": "Wall time includes loading, warm-up, metrics and file writing; per-call latency does not."
+}

@@ -1,0 +1,5 @@
+task,mode,category,count
+tweeteval_irony,json_generation,valid,760
+tweeteval_irony,json_generation,label_not_allowed_code,24
+tweeteval_irony,prefix_generation,valid,763
+tweeteval_irony,prefix_generation,label_not_allowed_code,21

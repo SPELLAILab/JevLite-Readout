@@ -1,0 +1,46 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "tasks": [
+    "hinglish_top",
+    "banking77",
+    "tweeteval_sentiment",
+    "emotion",
+    "tweeteval_irony",
+    "snli",
+    "sst5"
+  ],
+  "examples": 36695,
+  "task_average_accuracy_pct": {
+    "direct": 32.05,
+    "json": 21.13,
+    "prefix": 21.12,
+    "debiased": 42.51
+  },
+  "task_average_invalid_pct": {
+    "direct": 0.0,
+    "json": 36.76,
+    "prefix": 36.84,
+    "debiased": 0.0
+  },
+  "majority_class_accuracy_pct": 31.65,
+  "mean_latency_ms": {
+    "direct": 17.45,
+    "json": 92.87,
+    "prefix": 50.41,
+    "debiased": 17.45
+  },
+  "speedup_json_over_direct_ratio_of_means": 5.322,
+  "tasks_direct_significantly_better_holm": [
+    "hinglish_top",
+    "banking77",
+    "tweeteval_sentiment",
+    "emotion",
+    "snli",
+    "sst5"
+  ],
+  "direct_ece_range_pct": [
+    21.4,
+    54.98
+  ],
+  "recomputed_vs_notebook_max_abs_diff": 9.71e-17
+}

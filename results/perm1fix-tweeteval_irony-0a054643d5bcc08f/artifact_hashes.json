@@ -1,0 +1,12 @@
+{
+  "state.json": "1747735604e5d86a82e882dd4f93b46cce0f23258cf7b6e32ce4f1c2207cf294",
+  "tweeteval_irony_complete.json": "553f36a717dd7b25a21c98537195022235cf52919428ab9bf42db3a5a3a22b9c",
+  "manifest.json": "98e7db320499595390fb34562a10d0a2bc9ae820e793cac792a253f667151f3f",
+  "metrics_complete.csv": "f59e96ebec8c1e58cb7bbce6b7a7f889d4607afef93dd630a2c279f3eeb1ed36",
+  "metrics_live.json": "e98d671354d8f0d0f4dd1ff53a3fdd38ff9e2f3a8f62b71beada98f80abd51ec",
+  "comparison.png": "b426456424a7ca308b5997351d1ce97d76cf3e3b0311833ec0c0fa2a3c4ad5ba",
+  "metrics_live.csv": "f59e96ebec8c1e58cb7bbce6b7a7f889d4607afef93dd630a2c279f3eeb1ed36",
+  "tweeteval_irony.jsonl": "9ad34b82e061e4b06dbb2445855d651291be703d41f45d541b59ab99e904069d",
+  "invalid_breakdown.csv": "dfb7e85be1f227403855d1980085f4ede35f36d20776fc2e1686a6d55a4b014f",
+  "paired_comparisons.csv": "f94e198795ed9d130e4c97d836137e311d3fd48101975a84526cd8fadae4f18c"
+}

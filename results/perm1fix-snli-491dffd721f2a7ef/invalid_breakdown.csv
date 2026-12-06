@@ -1,0 +1,6 @@
+task,mode,category,count
+snli,json_generation,valid,9781
+snli,json_generation,label_not_allowed_code,41
+snli,json_generation,wrong_fields,2
+snli,prefix_generation,valid,9793
+snli,prefix_generation,label_not_allowed_code,31

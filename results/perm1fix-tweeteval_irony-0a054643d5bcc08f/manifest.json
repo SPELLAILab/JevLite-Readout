@@ -1,0 +1,99 @@
+{
+  "fingerprint": "0a054643d5bcc08f6e014d67556e53dd7618fdea0580fcc8e0f4215dbd647cc4",
+  "created_unix": 1790670704.6896617,
+  "contract": {
+    "schema": 1,
+    "study": "frozen-model output-format comparison; not proprietary Jev",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "implementation": "501ee67db4de5586104161a1610b16dbe820473ebdac62db4c0a1f634969b66a",
+    "settings": {
+      "seed": 42,
+      "max_input_tokens": 2048,
+      "max_new_tokens": 24,
+      "bootstrap_reps": 1000,
+      "gpu_hourly_usd": null,
+      "json_prefix": "{\"label\":\"",
+      "code_seed": 1,
+      "max_examples_per_task": null,
+      "run_prefix_generation": true,
+      "max_prefix_new_tokens": 6,
+      "instructions": {
+        "hinglish_top": "Identify the outermost intent in this Hindi-English code-switched request.",
+        "banking77": "Identify the banking customer request intent.",
+        "tweeteval_sentiment": "Classify the overall sentiment of the tweet.",
+        "emotion": "Identify the emotion expressed by the text.",
+        "tweeteval_irony": "Decide whether the tweet is ironic.",
+        "snli": "Determine whether the premise entails, contradicts, or is neutral about the hypothesis.",
+        "sst5": "Classify sentiment on the five-class scale from very negative to very positive."
+      },
+      "greedy": true,
+      "batch_size": 1
+    },
+    "environment": {
+      "python": "3.12.13",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "transformers": "5.8.1",
+        "accelerate": "1.13.0",
+        "huggingface-hub": "1.15.0",
+        "numpy": "2.4.6",
+        "pandas": "3.0.3",
+        "scipy": "1.17.1",
+        "scikit-learn": "1.8.0"
+      },
+      "device": "cuda:0",
+      "dtype": "torch.bfloat16",
+      "gpu": "NVIDIA H100 NVL MIG 1g.24gb",
+      "cuda": "12.4",
+      "attention": "sdpa"
+    },
+    "data": {
+      "tweeteval_irony": {
+        "audit": {
+          "task": "tweeteval_irony",
+          "raw_test_rows": 784,
+          "usable_rows": 784,
+          "evaluated_rows": 784,
+          "excluded_rows": 0,
+          "subsample_cap": null,
+          "unknown_label_rows": 0,
+          "duplicate_text_rows_retained": 0,
+          "labels": 2,
+          "source_url": "https://huggingface.co/datasets/cardiffnlp/tweet_eval",
+          "files": [
+            {
+              "name": "test.csv",
+              "sha256": "684e2013585a74210803376e7c3b2a68dc36c85461d3b5f7552a1a104395d5b5"
+            }
+          ]
+        },
+        "labels": [
+          "not_ironic",
+          "ironic"
+        ],
+        "codebook": {
+          "labels": [
+            "not_ironic",
+            "ironic"
+          ],
+          "codes": [
+            "1",
+            "0"
+          ],
+          "token_ids": [
+            16,
+            15
+          ],
+          "prefix_ids": [
+            4913,
+            1502,
+            3252
+          ],
+          "code_seed": 1
+        },
+        "order_sha256": "6cf60906e0209970e09abfc6ac238b9f2dbb64cc02f2ac41af8e60e66568999c"
+      }
+    }
+  }
+}

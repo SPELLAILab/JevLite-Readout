@@ -1,0 +1,50 @@
+{
+ "note": "minutes = finish - start stamps in the PBS job logs; one MIG 1g.24gb slice each; jobs ran concurrently",
+ "jobs": [
+  {
+   "id": "smoke",
+   "what": "3-row smoke test (1.5B)",
+   "minutes": 1.12
+  },
+  {
+   "id": "33422",
+   "what": "fine-tune script smoke test, cancelled, no result used",
+   "minutes": 2.33
+  },
+  {
+   "id": "33417",
+   "what": "main run, all 36,695 rows, sorted codes (1.5B)",
+   "minutes": 98.77
+  },
+  {
+   "id": "33419",
+   "what": "permuted codes, seed 1, all rows (1.5B)",
+   "minutes": 104.55
+  },
+  {
+   "id": "33420",
+   "what": "permuted codes, seed 2, all rows (1.5B)",
+   "minutes": 105.92
+  },
+  {
+   "id": "33423",
+   "what": "scaling: 0.5B, 3B (1000 rows/task), 7B (300 rows/task)",
+   "minutes": 65.6
+  },
+  {
+   "id": "33425",
+   "what": "permutation rerun: TweetEval sentiment (code seed 1)",
+   "minutes": 31.25
+  },
+  {
+   "id": "33426",
+   "what": "permutation rerun: SNLI (code seed 1)",
+   "minutes": 25.82
+  },
+  {
+   "id": "33427",
+   "what": "permutation rerun: TweetEval irony (code seed 1)",
+   "minutes": 2.23
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "state.json": "eb7924af956d00863fa477533a9044d76a2a09bae16aacac8173b19e1eaa781b",
+  "snli_complete.json": "c841a8dc9a169fa86413acfb7def8e4f93126e20d94cabc019f1d744e86c1c55",
+  "manifest.json": "b9550df4a91b4d7782933a614922024af18d88643cef41e994dbb9908b8762b1",
+  "metrics_complete.csv": "c496708e4c2e74d267322e0751f07dc98a362f80e56a6f978bf8c9a469cc9f0b",
+  "metrics_live.json": "2a7548ca10991f73704be35825373d21da250c6f8c7b25d0d27baa9578dc9454",
+  "snli.jsonl": "2d42af326d3af8d1cc0ce0343093d8b313e34e7e4e4a6ff6dd04d0218b610f38",
+  "comparison.png": "a5c7c51b342ef5d0c13aadfac59104fc147d76e911a5ae7b7f0f885ee0e84116",
+  "metrics_live.csv": "c496708e4c2e74d267322e0751f07dc98a362f80e56a6f978bf8c9a469cc9f0b",
+  "invalid_breakdown.csv": "abc8539edbf2d7f0ab3afbbd5fa1e3f0d7c7eb67cb327f45718b4009498647a3",
+  "paired_comparisons.csv": "ccffc9dc5ec93463f3249fa15beab71de1aa8c3c4568b982807c3ba039d430d9"
+}

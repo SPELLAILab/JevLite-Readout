@@ -1,0 +1,12 @@
+{
+  "tweeteval_sentiment.jsonl": "6212e4322559a9c4aed9d0387612fbf808ea68ded1abf3a4f7939ea51b383daf",
+  "state.json": "59f5f1df73c3778d02b9ab58fc6b33e66549fe7a0d095acb71f4b4aeecb9b7ee",
+  "manifest.json": "6cf1295df9c0d010c60df91c9f239eba54d90161e9bb533f7628487e1d639974",
+  "metrics_complete.csv": "9e9cfde61bef892db4c5269f721a7c59ab6838b1dc6d966232bb859c8c646793",
+  "metrics_live.json": "617a99acf86cc8a021f76665b8990b34c497fa36046ff650ee6e9c7764f29f2f",
+  "comparison.png": "42f9bc668d44f8298f39148ae4e06bfc5d1cb0e07018f0f9f6b257104127ad93",
+  "metrics_live.csv": "9e9cfde61bef892db4c5269f721a7c59ab6838b1dc6d966232bb859c8c646793",
+  "invalid_breakdown.csv": "eb5798baefedc6d354c94871963bb0b415f72a0fab0bba06cdae22386378af46",
+  "tweeteval_sentiment_complete.json": "e8643999e7edf79e87525be60493a354d93867e996587de81c58469db099ed70",
+  "paired_comparisons.csv": "b101cc8dcba1e3e9cde35f7da16a667f75136288a2b2b042ee0e3aee99979ddd"
+}
