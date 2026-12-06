@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <b>Vishal Singh Rawat</b> &middot; <b>Simranjit Singh</b><sup>*</sup>
+  <a href="https://github.com/vishalrawat1/"><b>Vishal Singh Rawat</b></a> &middot; <a href="https://singh.simranjit.workers.dev/"><b>Simranjit Singh</b></a><sup>*</sup>
 </p>
 
 <p align="center">
