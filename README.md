@@ -1,6 +1,39 @@
-# Direct Decisions or Generated Answers? A JevLite-Inspired Study of Frozen-Model Text Classification
+<h1 align="center">JevLite-Readout</h1>
 
-Code, raw run journals and analysis outputs for the AAAI-27 submission.
+<p align="center">
+  <img src="assets/banner.svg" alt="JevLite-Readout" width="100%">
+</p>
+
+<h2 align="center">Direct Decisions or Generated Answers?<br>A JevLite-Inspired Study of Frozen-Model Text Classification</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AAAI-2027-red" alt="AAAI 2027">
+  <img src="https://img.shields.io/badge/Tasks-7-yellow" alt="7 tasks">
+  <img src="https://img.shields.io/badge/Test%20examples-36%2C695-orange" alt="36,695 test examples">
+  <img src="https://img.shields.io/badge/Model-Qwen2.5--1.5B--Instruct-blue" alt="Qwen2.5-1.5B-Instruct">
+  <img src="https://img.shields.io/badge/Python-3.12-0078d4" alt="Python 3.12">
+</p>
+
+<p align="center">
+  <b>Vishal Singh Rawat</b> &middot; <b>Simranjit Singh</b><sup>*</sup>
+</p>
+
+<p align="center">
+  Department of Information Technology, Dr. B.R. Ambedkar National Institute of Technology Jalandhar, Punjab, India<br>
+  <sup>*</sup>Corresponding author
+</p>
+
+<p align="center">
+  AAAI 2027
+</p>
+
+<p align="center">
+  <a href="#layout">Layout</a> &middot; <a href="#reproduce">Reproduce</a> &middot; <a href="results/">Results</a> &middot; <a href="data/README.md">Datasets</a>
+</p>
+
+---
+
+Code, raw run journals and analysis outputs for the AAAI 2027 paper.
 One frozen Qwen2.5-1.5B-Instruct, three output formats, seven tasks, 36,695 test examples, no training:
 
 * **D** direct readout: argmax over single-token class codes after a forced `{"label":"` prefix
